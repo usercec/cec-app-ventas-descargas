@@ -1,16 +1,16 @@
 {
-    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.32.apk",
+    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.33.apk",
     "plazoHoras":  24,
-    "version":  "3.2.32",
-    "publicada":  "2026-11-30T09:12:58",
+    "version":  "3.2.33",
+    "publicada":  "2026-11-30T10:05:00",
     "obligatoria":  false,
-    "sha256":  "9267645a2c13930b70e41871eaa398f780086aa1ab6f134c123ba4a42fddf2b5",
-    "notas":  "Mínimo de venta vs. existencia corregido y exclusión de retenciones IVA del conteo de cobranzas en Cierre de Día.",
+    "sha256":  "48c3af1af509165937597505250529b4587412ff3140fbe23faad77d746cd58d",
+    "notas":  "Estatus Facturado y Anulado (8/9) en Mis Pedidos y ajuste visual de etiqueta Cliente en tarjetas.",
     "tamano":  58517449,
-    "versionCode":  352,
+    "versionCode":  353,
     "novedades":  [
-                      "Mínimo de venta vs. existencia: si la existencia es menor o igual al mínimo permite agregar hasta el stock disponible; si es mayor, exige siempre al menos el mínimo.",
-                      "Cierre de Día: ya no suma filas de retención IVA como cobranzas adicionales.",
-                      "148/148 pruebas unitarias del motor verificadas."
+                      "Mis Pedidos ahora muestra el estatus Facturado cuando el pedido fue confirmado/facturado en oficina (status 7).",
+                      "Los pedidos anulados desde oficina (status 8) o app (status 9) se marcan como Anulado y se excluyen del total vendido.",
+                      "Ajuste visual en tarjetas con nombres largos: la etiqueta Cliente: ya no se parte en varias líneas."
                   ]
 }
