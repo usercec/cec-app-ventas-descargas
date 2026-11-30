@@ -1,15 +1,16 @@
 {
-    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.31.apk",
+    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.32.apk",
     "plazoHoras":  24,
-    "version":  "3.2.31",
-    "publicada":  "2026-11-27T14:05:15",
+    "version":  "3.2.32",
+    "publicada":  "2026-11-30T09:12:58",
     "obligatoria":  false,
-    "sha256":  "0b5687dcbc02d0dca3b70df517da31e7534bae75846bdc0e21bbb64b9d6824c0",
-    "notas":  "Control remoto de licencias activo también al iniciar sesión y en primer plano sin cerrar la app.",
+    "sha256":  "9267645a2c13930b70e41871eaa398f780086aa1ab6f134c123ba4a42fddf2b5",
+    "notas":  "Mínimo de venta vs. existencia corregido y exclusión de retenciones IVA del conteo de cobranzas en Cierre de Día.",
     "tamano":  58517449,
-    "versionCode":  351,
+    "versionCode":  352,
     "novedades":  [
-                      "Verificación inmediata de licencia al iniciar sesión (clave o huella).",
-                      "Vigía ligero en primer plano (cada 45 s con ETag 304): bloquea sesiones abiertas automáticamente al detener la app sin necesidad de cerrarla."
+                      "Mínimo de venta vs. existencia: si la existencia es menor o igual al mínimo permite agregar hasta el stock disponible; si es mayor, exige siempre al menos el mínimo.",
+                      "Cierre de Día: ya no suma filas de retención IVA como cobranzas adicionales.",
+                      "148/148 pruebas unitarias del motor verificadas."
                   ]
 }
