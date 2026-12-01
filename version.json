@@ -1,16 +1,14 @@
 {
-    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.33.apk",
-    "plazoHoras":  24,
-    "version":  "3.2.33",
-    "publicada":  "2026-11-30T10:05:00",
-    "obligatoria":  false,
-    "sha256":  "48c3af1af509165937597505250529b4587412ff3140fbe23faad77d746cd58d",
-    "notas":  "Estatus Facturado y Anulado (8/9) en Mis Pedidos y ajuste visual de etiqueta Cliente en tarjetas.",
-    "tamano":  58517449,
-    "versionCode":  353,
+    "versionCode":  354,
+    "version":  "3.2.34",
+    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.34.apk",
+    "sha256":  "80e207bc64e6893ee5abbd2bd79d3cc6f6fb37cfccc0d476c443e8850e6305b8",
+    "tamano":  58529737,
+    "notas":  "Estabilidad en desplegables y estatus de pedidos",
     "novedades":  [
-                      "Mis Pedidos ahora muestra el estatus Facturado cuando el pedido fue confirmado/facturado en oficina (status 7).",
-                      "Los pedidos anulados desde oficina (status 8) o app (status 9) se marcan como Anulado y se excluyen del total vendido.",
-                      "Ajuste visual en tarjetas con nombres largos: la etiqueta Cliente: ya no se parte en varias líneas."
-                  ]
+                      "Desplegables protegidos contra cierres inesperados en Android,Los pedidos confirmados por oficina ahora muestran Recibido"
+                  ],
+    "obligatoria":  false,
+    "plazoHoras":  24,
+    "publicada":  "2026-12-01T12:14:46"
 }
