@@ -1,8 +1,8 @@
 {
   "producto": "AppCEC",
-  "estado": "DETENIDA",
+  "estado": "ACTIVA",
   "limpiarLocal": false,
-  "emitida": "2026-12-03T18:55:17Z",
+  "emitida": "2026-12-03T18:55:48Z",
   "mensaje": "Aplicación suspendida temporalmente por Corporación El Campesino. Comuníquese con soporte técnico para reactivarla.",
-  "firma": "FXFe52jrQupaYUMWkk0lZzOXmL8qVVP8RdnZdSs7u0bNDZ2zOLfyBruYNCCg+rEGCQ0XnHe6rTNnNm1lNpZJk1841buO7Mkfy1WadhejPbSRMvyvPMTY/svgVLZtl0WMXmRMAhfDsv7Ma9+GUO4EOMH9A305mavnilv4ePw5KHu5cmeiigYFBnfULyLHxgpLtce7iU0XQWITjeZ22QDiaXcCkJDJEyAWPfmu5a+eTk1PzpH5yXpTHHsOxUvGASWiuWQZJePX+zgIUce8qPYNq4e12KvnNrvejxjjP02Gw9fFSTV9gMKYgN+hpnavVR0m1kj/tra7NAgOK2fXdbJZiw=="
+  "firma": "j1TV7orR3TTeM+MqwjunJ3ZWm1Yn6m5v5LX+FIz8qotKtpl8+d1sbFEEwiboBlsUJx8FtzRS0I++hZ5i8OFefBu95rD3TXac/rZ+VBQvT9Zcqk7fwVMNgOVs8PsozEeBruicyGk7xdQD4B164GW7XdVfkic92cIMxdIXy3DePKYwZZnYchqE0Q7zhXmc6yCsgHG60yMTrQ8zX/a4EbwVtI7JZF/WyEA1r4Hgi3e2S0q3P3Swn1AUVZFM84S4XWVxIAwqzEMchopd0hS/NzRfwIRGBmZa7J8qWKUESVYVSZcJ4UfVjn7+bZaQFDK7wYiXwLbIgjQtj3scV7eQBgPoiA=="
 }
