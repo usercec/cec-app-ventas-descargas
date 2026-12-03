@@ -1,14 +1,14 @@
 {
-    "versionCode":  354,
-    "version":  "3.2.34",
-    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.34.apk",
-    "sha256":  "80e207bc64e6893ee5abbd2bd79d3cc6f6fb37cfccc0d476c443e8850e6305b8",
-    "tamano":  58529737,
-    "notas":  "Estabilidad en desplegables y estatus de pedidos",
+    "versionCode":  355,
+    "version":  "3.2.35",
+    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.35.apk",
+    "sha256":  "a9c9ab35219461f9b1f78671f996615dd8a4b47c5ece732cbc830a08d30a627d",
+    "tamano":  58550217,
+    "notas":  "Abre el PDF de la retención IVA digital al tocar el comprobante en Cobranzas.",
     "novedades":  [
-                      "Desplegables protegidos contra cierres inesperados en Android,Los pedidos confirmados por oficina ahora muestran Recibido"
+                      "Toca el comprobante de retención (botón PDF) en Cobranzas para descargar y abrir el PDF digital desde Factu."
                   ],
     "obligatoria":  false,
     "plazoHoras":  24,
-    "publicada":  "2026-12-01T12:14:46"
+    "publicada":  "2026-12-03T10:46:30"
 }
