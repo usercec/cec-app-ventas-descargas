@@ -1,8 +1,8 @@
 {
   "producto": "BackendRC",
-  "estado": "DETENIDA",
+  "estado": "ACTIVA",
   "limpiarLocal": false,
-  "emitida": "2026-12-08T14:18:28Z",
-  "mensaje": "Aplicación suspendida temporalmente por Corporación El Campesino. Comuníquese con soporte técnico para reactivarla.",
-  "firma": "JIIVgyS8HvHRSVtnOi27m3cbJ9j9nKW6c8q/n7RZqS9c8vue+wxLjhrqMbEm4MnCYbShmxbzi7rmE8+YhBXBHPQSU3K/sT+UYbWAHxGwoBhQ4xc3AyPiKZvwt3Vr42Hn3heEL2KRr6oBtZUwjbZXrl5hac9TtUmESSgNkwwi6wE0NHWHUuQVIHNGU1Pq1S3c138UAnF5EWMDEum73K2HH3sgHRxZTwydJ/LhBt7FevDZVGue2l9cukw93w+6Qc/ByuIDHVCtOrFmCkRZ9EuSghKIGf+E3GnI+X1TeaxAxLxKi8RyS64ho36mlIE11Vr2G9G6ZmhICmzVAtgNCvQNjg=="
+  "emitida": "2026-12-08T14:21:51Z",
+  "mensaje": "Servicio activo.",
+  "firma": "WXZb0HSfr/5a7EgM5diIBH5n36MXC3Q4ti70qv5ntlV4TJnDy3ASJdzrQMs7ijiIa7Ged5zf8zZeQTc1zi8bHbyNp8uX9rg8IYKDY2A4OHxqaFSQ/sF1Y2bOYOoGgjt4bnr+nI0gAvl5iWOciMmy5cRRKTtHgKFK/pLbUOVWNdxBhLsi/u7tKGmCp68oPYlbjR7+AOI2RKziZxvkqq2YexoPVADzesw6V08U18lEnm4ZNvp9OKnMSwVymGYfpM2PV/RXcgY5N9lPGMkpIDQumSOJhmqss13CLRvATHcz/wAMSiBHBmD+zVWKKg3z4zBHp3cQkjtFKjKXNPro243TOQ=="
 }
