@@ -1,14 +1,17 @@
 {
-    "versionCode":  355,
-    "version":  "3.2.35",
-    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.35.apk",
-    "sha256":  "a9c9ab35219461f9b1f78671f996615dd8a4b47c5ece732cbc830a08d30a627d",
-    "tamano":  58550217,
-    "notas":  "Abre el PDF de la retención IVA digital al tocar el comprobante en Cobranzas.",
+    "versionCode":  360,
+    "version":  "3.2.40",
+    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.40.apk",
+    "sha256":  "8c6d3420a6bb7e557142c4e214b0f545df6336787fca0668430783b29dc950ee",
+    "tamano":  58779593,
+    "notas":  "Buscador de clientes en Ruta, ventana emergente de Otros artículos en Paso 5 y mejoras de rendimiento y cobranza.",
     "novedades":  [
-                      "Toca el comprobante de retención (botón PDF) en Cobranzas para descargar y abrir el PDF digital desde Factu."
+                      "Buscador de clientes por nombre o código en Planificación de la ruta, conservando el orden de visita.",
+                      "Botón flotante verde (+) en los artículos del Paso 5 para abrir una ventana emergente con los demás artículos de esa categoría sin regresar atrás.",
+                      "Cálculo de Pronto Pago al 96 % acumulado del total cobrado y mejoras de velocidad al agregar productos al carrito.",
+                      "Paso 6 (Sugeridos para completar) muestra solo artículos disponibles del catálogo de la ruta."
                   ],
     "obligatoria":  false,
     "plazoHoras":  24,
-    "publicada":  "2026-12-03T10:46:30"
+    "publicada":  "2026-12-08T18:11:20"
 }
