@@ -1,16 +1,15 @@
 {
-    "versionCode":  362,
-    "version":  "3.2.42",
-    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.42.apk",
-    "sha256":  "a807427924073763df91a19b36ac4baddf9c806cd18137ef10a4306b11542ffe",
+    "versionCode":  363,
+    "version":  "3.2.43",
+    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.43.apk",
+    "sha256":  "c6fb24df5c7ea3a54d33df0ea3831268406ac129f24a474bf9dddc6a43b950f6",
     "tamano":  58800073,
-    "notas":  "Diagnóstico de soporte completo y menos falsos avisos al cambiar de app.",
+    "notas":  "Sugerencias de siguiente escala de Campi corregidas en Paso 5 y ventana de otros artículos.",
     "novedades":  [
-                      "El diagnóstico enviado a soporte ahora viaja como archivo .txt completo sin recortarse en WhatsApp.",
-                      "Los congelamientos y errores aparecen al principio del reporte de soporte.",
-                      "El vigilante se pausa al salir a segundo plano (WhatsApp o pantalla apagada) para evitar avisos falsos."
+                      "Campi ahora muestra las sugerencias de siguiente escala también dentro de la ventana emergente verde (+) de otros artículos en Paso 5.",
+                      "Las metas de siguiente escala siempre se redondean hacia arriba al múltiplo válido para activar el descuento sin quedarse cortas."
                   ],
     "obligatoria":  false,
     "plazoHoras":  24,
-    "publicada":  "2026-12-09T13:41:33"
+    "publicada":  "2026-12-09T16:16:20"
 }
