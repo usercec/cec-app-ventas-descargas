@@ -1,17 +1,17 @@
 {
-    "versionCode":  360,
-    "version":  "3.2.40",
-    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.40.apk",
-    "sha256":  "8c6d3420a6bb7e557142c4e214b0f545df6336787fca0668430783b29dc950ee",
-    "tamano":  58779593,
-    "notas":  "Buscador de clientes en Ruta, ventana emergente de Otros artículos en Paso 5 y mejoras de rendimiento y cobranza.",
+    "versionCode":  361,
+    "version":  "3.2.41",
+    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.41.apk",
+    "sha256":  "8fd359ed99a3adb9208f24f20787cbb89bf39e455532dddb799492654da93b87",
+    "tamano":  58795977,
+    "notas":  "Envío de pedidos por lote (En espera) en Mis pedidos, buscador de clientes en Ruta y ventana emergente Otros artículos en Paso 5.",
     "novedades":  [
+                      "En Mis pedidos ahora puedes marcar o desmarcar cada pedido pendiente para enviarlo por lote o dejarlo En espera sin eliminarlo.",
+                      "Botones de cada pedido alineados en una sola fila compacta (Eliminar, Editar, Adicional y Resumen).",
                       "Buscador de clientes por nombre o código en Planificación de la ruta, conservando el orden de visita.",
-                      "Botón flotante verde (+) en los artículos del Paso 5 para abrir una ventana emergente con los demás artículos de esa categoría sin regresar atrás.",
-                      "Cálculo de Pronto Pago al 96 % acumulado del total cobrado y mejoras de velocidad al agregar productos al carrito.",
-                      "Paso 6 (Sugeridos para completar) muestra solo artículos disponibles del catálogo de la ruta."
+                      "Botón flotante verde (+) en los artículos del Paso 5 para abrir una ventana emergente con los demás artículos de esa categoría."
                   ],
     "obligatoria":  false,
     "plazoHoras":  24,
-    "publicada":  "2026-12-08T18:11:20"
+    "publicada":  "2026-12-09T08:52:52"
 }
