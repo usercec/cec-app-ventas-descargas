@@ -1,15 +1,16 @@
 {
-    "versionCode":  363,
-    "version":  "3.2.43",
-    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.43.apk",
-    "sha256":  "c6fb24df5c7ea3a54d33df0ea3831268406ac129f24a474bf9dddc6a43b950f6",
+    "versionCode":  364,
+    "version":  "3.2.44",
+    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.44.apk",
+    "sha256":  "1a94552ffd1a0ffc4c3de960ba3f2cdce8680accda7933c1034bd71570b00fdf",
     "tamano":  58800073,
-    "notas":  "Sugerencias de siguiente escala de Campi corregidas en Paso 5 y ventana de otros artículos.",
+    "notas":  "Conteo exacto de visitas del día en Inicio y Ruta.",
     "novedades":  [
-                      "Campi ahora muestra las sugerencias de siguiente escala también dentro de la ventana emergente verde (+) de otros artículos en Paso 5.",
-                      "Las metas de siguiente escala siempre se redondean hacia arriba al múltiplo válido para activar el descuento sin quedarse cortas."
+                      "Inicio y la pestaña Ruta ahora cuentan exactamente los mismos clientes activos asignados al día de hoy.",
+                      "Al cambiar un cliente de día en la ruta ya no aparece duplicado en su día anterior.",
+                      "Si un día no tiene visitas programadas, muestra 0 visitas en lugar de toda la cartera."
                   ],
     "obligatoria":  false,
     "plazoHoras":  24,
-    "publicada":  "2026-12-09T16:16:20"
+    "publicada":  "2026-12-09T17:14:22"
 }
