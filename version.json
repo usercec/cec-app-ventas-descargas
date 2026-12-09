@@ -1,17 +1,16 @@
 {
-    "versionCode":  361,
-    "version":  "3.2.41",
-    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.41.apk",
-    "sha256":  "8fd359ed99a3adb9208f24f20787cbb89bf39e455532dddb799492654da93b87",
-    "tamano":  58795977,
-    "notas":  "Envío de pedidos por lote (En espera) en Mis pedidos, buscador de clientes en Ruta y ventana emergente Otros artículos en Paso 5.",
+    "versionCode":  362,
+    "version":  "3.2.42",
+    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.42.apk",
+    "sha256":  "a807427924073763df91a19b36ac4baddf9c806cd18137ef10a4306b11542ffe",
+    "tamano":  58800073,
+    "notas":  "Diagnóstico de soporte completo y menos falsos avisos al cambiar de app.",
     "novedades":  [
-                      "En Mis pedidos ahora puedes marcar o desmarcar cada pedido pendiente para enviarlo por lote o dejarlo En espera sin eliminarlo.",
-                      "Botones de cada pedido alineados en una sola fila compacta (Eliminar, Editar, Adicional y Resumen).",
-                      "Buscador de clientes por nombre o código en Planificación de la ruta, conservando el orden de visita.",
-                      "Botón flotante verde (+) en los artículos del Paso 5 para abrir una ventana emergente con los demás artículos de esa categoría."
+                      "El diagnóstico enviado a soporte ahora viaja como archivo .txt completo sin recortarse en WhatsApp.",
+                      "Los congelamientos y errores aparecen al principio del reporte de soporte.",
+                      "El vigilante se pausa al salir a segundo plano (WhatsApp o pantalla apagada) para evitar avisos falsos."
                   ],
     "obligatoria":  false,
     "plazoHoras":  24,
-    "publicada":  "2026-12-09T08:52:52"
+    "publicada":  "2026-12-09T13:41:33"
 }
