@@ -1,16 +1,15 @@
 {
-    "versionCode":  364,
-    "version":  "3.2.44",
-    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.44.apk",
-    "sha256":  "1a94552ffd1a0ffc4c3de960ba3f2cdce8680accda7933c1034bd71570b00fdf",
+    "versionCode":  365,
+    "version":  "3.2.45",
+    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.45.apk",
+    "sha256":  "b58bb543cb1d384e4674867b105071b9b6d8510fe0f949415f7bbfcb8bd10fad",
     "tamano":  58800073,
-    "notas":  "Conteo exacto de visitas del día en Inicio y Ruta.",
+    "notas":  "Cobranza y diagnóstico usan siempre la última tasa BCV publicada (regla CEC).",
     "novedades":  [
-                      "Inicio y la pestaña Ruta ahora cuentan exactamente los mismos clientes activos asignados al día de hoy.",
-                      "Al cambiar un cliente de día en la ruta ya no aparece duplicado en su día anterior.",
-                      "Si un día no tiene visitas programadas, muestra 0 visitas en lugar de toda la cartera."
+                      "En cobranzas del día se toma siempre la última tasa BCV publicada, incluso en feriados bancarios o cuando ya está publicada la del próximo día hábil.",
+                      "El estado del teléfono también reconoce la última tasa publicada sin avisos falsos de tasa vieja."
                   ],
     "obligatoria":  false,
     "plazoHoras":  24,
-    "publicada":  "2026-12-09T17:14:22"
+    "publicada":  "2026-12-14T10:09:18"
 }
