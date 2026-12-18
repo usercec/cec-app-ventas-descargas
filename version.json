@@ -1,15 +1,14 @@
 {
-    "versionCode":  365,
-    "version":  "3.2.45",
-    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.45.apk",
-    "sha256":  "b58bb543cb1d384e4674867b105071b9b6d8510fe0f949415f7bbfcb8bd10fad",
-    "tamano":  58800073,
-    "notas":  "Cobranza y diagnóstico usan siempre la última tasa BCV publicada (regla CEC).",
+    "versionCode":  366,
+    "version":  "3.2.46",
+    "url":  "https://github.com/usercec/cec-app-ventas-descargas/raw/main/ElCampesino_Ventas_3.2.46.apk",
+    "sha256":  "92712bb2dfddb9c3c34d4f96292736a2a66a1f1c7460362fb81a39d89316ae1e",
+    "tamano":  58824649,
+    "notas":  "Selector de Banco de Origen y Banco Destino en cobranzas.",
     "novedades":  [
-                      "En cobranzas del día se toma siempre la última tasa BCV publicada, incluso en feriados bancarios o cuando ya está publicada la del próximo día hábil.",
-                      "El estado del teléfono también reconoce la última tasa publicada sin avisos falsos de tasa vieja."
+                      "Nuevo selector Banco de Origen (Desde donde pago) con la lista oficial de bancos en el Paso 1 de Cobranza.,Etiqueta aclarada a Banco Destino (En cual Cuenta Pago) y orden mejorado (origen primero, destino debajo)."
                   ],
     "obligatoria":  false,
     "plazoHoras":  24,
-    "publicada":  "2026-12-14T10:09:18"
+    "publicada":  "2026-12-18T18:51:22"
 }
